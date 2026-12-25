@@ -7,3 +7,6 @@ https://drk6xq0vhn.gpcdn.net/hls/btv_world_720/index.m3u8
 https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv_720/index.m3u8
 #EXTINF:-1 ,CHANNEL 1
 https://drk6xq0vhn.gpcdn.net/hls/channel_1_hd_720/index.m3u8
+#EXTINF:-1 ,Bangla Vision
+#EXTHTTP:{"cookie":"Edge-Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vd3Jjb3ZjcnB5LmdwY2RuLm5ldC9icGstdHYvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiRWRnZVRpbWUiOjE3ODgyNTMyMzd9fX1dfQ;Edge-Signature=V3G6GBiA2N6wlM8aLqfdsv1kOW8Z1pxEZgL9GwEuiIs"}
+https://owrcovcrpy.gpcdn.net/bpk-tv/1715/output/index.m3u8
